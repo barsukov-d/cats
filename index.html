@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пекарня «Колос»</title>
+  <style>
+    :root {
+      --tan: #f5ecd7;
+      --brown: #5c4326;
+      --gold: #c8912f;
+      --dark: #3a2c18;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--dark);
+      background: var(--tan);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--brown);
+      color: var(--tan);
+      text-align: center;
+      padding: 48px 20px;
+      border-bottom: 4px solid var(--gold);
+    }
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+    header p {
+      margin-top: 8px;
+      font-style: italic;
+      color: var(--gold);
+    }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    section { margin-bottom: 48px; }
+    h2 {
+      color: var(--brown);
+      font-size: 2rem;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .about p { margin-bottom: 12px; }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 14px 0;
+      border-bottom: 1px dashed #c9b892;
+    }
+    .menu-item:last-child { border-bottom: none; }
+    .menu-item .name { font-size: 1.15rem; }
+    .menu-item .desc {
+      display: block;
+      font-size: 0.9rem;
+      color: #7a6a4c;
+      font-style: italic;
+    }
+    .menu-item .price {
+      font-weight: bold;
+      color: var(--gold);
+      white-space: nowrap;
+      padding-left: 16px;
+    }
+    footer {
+      background: var(--brown);
+      color: var(--tan);
+      text-align: center;
+      padding: 32px 20px;
+      border-top: 4px solid var(--gold);
+    }
+    footer h2 {
+      color: var(--gold);
+      border: none;
+    }
+    footer a { color: var(--tan); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Пекарня «Колос»</h1>
+    <p>Свежий хлеб и выпечка каждый день</p>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>О нас</h2>
+      <p>Пекарня «Колос» открылась, чтобы наполнить город ароматом настоящего хлеба. Каждое утро наши пекари замешивают тесто вручную и выпекают продукцию из отборной муки, натуральной закваски и чистой воды — без консервантов и лишней химии.</p>
+      <p>Мы верим, что хороший хлеб объединяет людей. Приходите за тёплой булочкой к завтраку или за душистым караваем к семейному столу — мы всегда рады гостям.</p>
+    </section>
+
+    <section class="menu">
+      <h2>Меню</h2>
+
+      <div class="menu-item">
+        <span class="name">Хлеб «Колос» на закваске
+          <span class="desc">Ржано-пшеничный, 500 г</span>
+        </span>
+        <span class="price">120 ₽</span>
+      </div>
+
+      <div class="menu-item">
+        <span class="name">Багет французский
+          <span class="desc">Хрустящая корочка, мягкий мякиш</span>
+        </span>
+        <span class="price">95 ₽</span>
+      </div>
+
+      <div class="menu-item">
+        <span class="name">Круассан сливочный
+          <span class="desc">Слоёное тесто на масле</span>
+        </span>
+        <span class="price">85 ₽</span>
+      </div>
+
+      <div class="menu-item">
+        <span class="name">Булочка с корицей
+          <span class="desc">С нежной сахарной глазурью</span>
+        </span>
+        <span class="price">70 ₽</span>
+      </div>
+
+      <div class="menu-item">
+        <span class="name">Пирог с яблоком
+          <span class="desc">Кусочек, песочное тесто</span>
+        </span>
+        <span class="price">110 ₽</span>
+      </div>
+
+      <div class="menu-item">
+        <span class="name">Пряник медовый
+          <span class="desc">По домашнему рецепту</span>
+        </span>
+        <span class="price">60 ₽</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Контакты</h2>
+    <p>Адрес: г. Москва, ул. Пекарская, д. 7</p>
+    <p>Телефон: +7 (495) 123-45-67</p>
+    <p>Эл. почта: <a href="mailto:hello@kolos-bakery.ru">hello@kolos-bakery.ru</a></p>
+    <p>Работаем ежедневно с 8:00 до 21:00</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пекарня «Колос»</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #3a2c1a;
+      background: #fbf6ee;
+      line-height: 1.6;
+    }
+    header {
+      background: #7a4f28;
+      color: #fbf6ee;
+      text-align: center;
+      padding: 48px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+    header p {
+      margin-top: 8px;
+      font-style: italic;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    section {
+      margin-bottom: 48px;
+    }
+    h2 {
+      font-size: 1.8rem;
+      color: #7a4f28;
+      border-bottom: 2px solid #d8c3a5;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .menu-list {
+      list-style: none;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 12px 0;
+      border-bottom: 1px dashed #d8c3a5;
+    }
+    .menu-item .name {
+      font-size: 1.1rem;
+    }
+    .menu-item .price {
+      font-weight: bold;
+      color: #7a4f28;
+      white-space: nowrap;
+      padding-left: 16px;
+    }
+    footer {
+      background: #3a2c1a;
+      color: #fbf6ee;
+      text-align: center;
+      padding: 32px 20px;
+    }
+    footer h2 {
+      color: #fbf6ee;
+      border-bottom: none;
+    }
+    footer p {
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Колос</h1>
+    <p>Пекарня с любовью к хлебу</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>О нас</h2>
+      <p>
+        Пекарня «Колос» каждый день печёт свежий хлеб и выпечку по традиционным
+        рецептам. Мы работаем на натуральной закваске, используем муку из
+        отборного зерна и не добавляем консервантов. Заходите к нам за тёплым
+        хлебом, ароматными булочками и хорошим настроением.
+      </p>
+    </section>
+
+    <section id="menu">
+      <h2>Меню</h2>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <span class="name">Хлеб «Бородинский»</span>
+          <span class="price">75 ₽</span>
+        </li>
+        <li class="menu-item">
+          <span class="name">Багет французский</span>
+          <span class="price">85 ₽</span>
+        </li>
+        <li class="menu-item">
+          <span class="name">Чиабатта с оливками</span>
+          <span class="price">90 ₽</span>
+        </li>
+        <li class="menu-item">
+          <span class="name">Круассан с миндалём</span>
+          <span class="price">120 ₽</span>
+        </li>
+        <li class="menu-item">
+          <span class="name">Булочка с корицей</span>
+          <span class="price">70 ₽</span>
+        </li>
+        <li class="menu-item">
+          <span class="name">Пирог с яблоками</span>
+          <span class="price">250 ₽</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Контакты</h2>
+    <p>Адрес: г. Москва, ул. Пекарская, д. 12</p>
+    <p>Телефон: +7 (495) 123-45-67</p>
+    <p>Email: hello@kolos-bakery.ru</p>
+    <p>Часы работы: ежедневно с 8:00 до 20:00</p>
+  </footer>
+</body>
+</html>
